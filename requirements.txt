@@ -1,0 +1,14 @@
+fastapi
+pymupdf
+uvicorn
+pydantic
+pandas
+numpy
+sympy
+streamlit
+requests
+scikit-learn
+joblib
+openai
+
+

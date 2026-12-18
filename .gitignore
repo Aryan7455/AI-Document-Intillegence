@@ -1,0 +1,27 @@
+# Python
+_pycache_/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+myenv/
+venv/
+.env/
+
+# Secrets
+.env
+*.pem
+secrets.json
+
+# Uploaded and generated data
+uploaded_pdfs/
+extracted_text/
+embeddings/
+jsons/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
